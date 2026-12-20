@@ -23,6 +23,7 @@ concurrency:
 env:
   CLOCK_OVERRIDE: "2026-09-15T10:00:00Z"
   SET: l03
+  L11_REPO: https://github.com/chaynikova/paypilot-dz10.git
 
 jobs:
   daily:
@@ -66,7 +67,7 @@ jobs:
       GATE: release
       PROFILE: clean
       JUDGE_BACKEND: ollama
-      JUDGE_MODEL: qwen2.5:7b
+      JUDGE_MODEL: qwen3.5:4b
       OLLAMA_URL: http://host.docker.internal:11434
     steps:
       - uses: actions/checkout@v4
